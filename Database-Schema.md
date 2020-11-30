@@ -1,1 +1,2 @@
 [dbdiagram](https://dbdiagram.io/d/5fb805b63a78976d7b7cc860)
+<img src="./assets/resources/database-schema.png" alt="Database Diagram"/>
